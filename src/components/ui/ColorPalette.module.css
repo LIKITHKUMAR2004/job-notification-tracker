@@ -1,0 +1,38 @@
+/* Color system — all palette colors visible. Spacing from scale only. */
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.swatch {
+  width: var(--space-5);
+  height: var(--space-3);
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.swatchBg { background: var(--color-bg); }
+.swatchText { background: var(--color-text); }
+.swatchAccent { background: var(--color-accent); }
+.swatchSuccess { background: var(--color-success); }
+.swatchWarning { background: var(--color-warning); }
+
+.label {
+  font-size: var(--text-size-small);
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.hex {
+  font-size: var(--text-size-small);
+  color: var(--color-muted);
+}

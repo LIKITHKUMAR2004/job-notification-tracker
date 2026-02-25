@@ -1,0 +1,29 @@
+/* Step explanation — Secondary Panel. Spacing from scale only. */
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: var(--text-size-h3);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  margin: 0;
+}
+
+.content {
+  font-size: var(--text-size-body);
+  line-height: var(--line-height-body);
+  color: var(--color-muted);
+}
+
+.content p {
+  margin: 0 0 var(--space-2) 0;
+}
+
+.content p:last-child {
+  margin-bottom: 0;
+}

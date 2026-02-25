@@ -1,0 +1,19 @@
+.label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-size-body);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.input {
+  width: var(--space-3);
+  height: var(--space-3);
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+
+.text {
+  flex: 1;
+}

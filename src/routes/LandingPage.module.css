@@ -1,0 +1,20 @@
+.wrapper {
+  padding: var(--space-5) var(--space-4);
+  max-width: var(--text-max-width);
+}
+
+.headline {
+  font-family: var(--font-serif);
+  font-size: var(--text-size-h1);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  margin: 0 0 var(--space-2) 0;
+  color: var(--color-text);
+}
+
+.subtext {
+  font-size: var(--text-size-body-large);
+  line-height: var(--line-height-body);
+  color: var(--color-muted);
+  margin: 0 0 var(--space-4) 0;
+}

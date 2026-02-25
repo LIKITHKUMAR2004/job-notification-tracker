@@ -1,0 +1,53 @@
+/**
+ * Job Notification App — Design System Tokens
+ * Design philosophy: Calm, intentional, coherent, confident.
+ * Not flashy, not playful, not hackathon-style.
+ * No gradients, no glassmorphism, no neon colors, no animation noise.
+ */
+
+:root {
+  /* ——— COLOR SYSTEM (all used in UI) ——— */
+  --color-bg: #F7F6F3;
+  --color-text: #111111;
+  --color-accent: #8B0000;
+  --color-success: #4a5d4a;
+  --color-warning: #8a7a4a;
+
+  /* Derived only (no extra hues): border and muted */
+  --color-border: #e0ded9;
+  --color-border-focus: #8B0000;
+  --color-muted: #5c5c5c;
+
+  /* ——— TYPOGRAPHY (no decorative fonts, no random sizes) ——— */
+  --font-serif: 'Libre Baskerville', Georgia, serif;
+  --font-sans: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Body: 16–18px. Headings: large serif. */
+  --text-size-small: 16px;
+  --text-size-body: 16px;
+  --text-size-body-large: 18px;
+  --text-size-h3: 24px;
+  --text-size-h2: 32px;
+  --text-size-h1: 40px;
+
+  --line-height-tight: 1.4;
+  --line-height-body: 1.6;
+  --line-height-relaxed: 1.8;
+
+  --text-max-width: 720px;
+
+  /* ——— SPACING (only this scale: 8, 16, 24, 40, 64) ——— */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+
+  /* ——— LAYOUT & COMPONENTS ——— */
+  --workspace-ratio: 70%;
+  --panel-ratio: 30%;
+  --radius: 6px;
+  /* Interaction: 150–200ms, ease-in-out. No bounce, no parallax. */
+  --transition-duration: 180ms;
+  --transition-ease: ease-in-out;
+}

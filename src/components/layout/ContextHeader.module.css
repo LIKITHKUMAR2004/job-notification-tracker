@@ -1,0 +1,19 @@
+.contextHeader {
+  padding: var(--space-4) var(--space-4) var(--space-3);
+  max-width: var(--text-max-width);
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: var(--text-size-h1);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.subtitle {
+  font-size: var(--text-size-body);
+  line-height: var(--line-height-body);
+  color: var(--color-muted);
+  margin: 0;
+}

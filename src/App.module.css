@@ -1,0 +1,49 @@
+/* App shell — layout only. Spacing from scale: 8, 16, 24, 40, 64. No inline styles. */
+
+.root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.workspaceCards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.panelContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.panelBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.cardTitle {
+  margin: 0;
+}
+
+.cardBodyText {
+  margin: 0;
+}
+
+.panelTitle {
+  margin-top: 0;
+}
+
+.panelText {
+  font-size: var(--text-size-body);
+  color: var(--color-muted);
+  margin: 0;
+}
+
+.warningText {
+  font-size: var(--text-size-body);
+  color: var(--color-warning);
+  margin: 0;
+}

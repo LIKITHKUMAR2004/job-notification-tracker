@@ -1,0 +1,7 @@
+/* Page shell: Top Bar → Context Header → Workspace + Panel → Proof Footer. Spacing scale only. */
+
+.shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}

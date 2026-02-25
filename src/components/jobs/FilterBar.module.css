@@ -1,0 +1,38 @@
+.bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: var(--space-2);
+  padding: var(--space-3) 0;
+}
+
+.toggleWrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-size-small);
+  color: var(--color-text);
+  cursor: pointer;
+  grid-column: 1 / -1;
+}
+
+.toggleInput {
+  width: var(--space-3);
+  height: var(--space-3);
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+
+.toggleLabel {
+  flex: 1;
+}
+
+@media (min-width: 900px) {
+  .bar {
+    grid-template-columns: 1fr repeat(5, minmax(120px, 1fr));
+  }
+
+  .toggleWrap {
+    grid-column: auto;
+    align-self: flex-end;
+  }
+}

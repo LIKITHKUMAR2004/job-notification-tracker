@@ -1,0 +1,93 @@
+/**
+ * Global styles — reset, base typography, layout constraints.
+ * Design philosophy: Calm, intentional, coherent, confident.
+ * No gradients, glassmorphism, neon, or animation noise.
+ */
+
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-size-body);
+  line-height: var(--line-height-body);
+}
+
+/* Text blocks: max width for readability */
+.text-block {
+  max-width: var(--text-max-width);
+}
+
+/* Headings — serif, confident, generous spacing */
+h1, .h1 {
+  font-family: var(--font-serif);
+  font-size: var(--text-size-h1);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  letter-spacing: -0.02em;
+  margin: 0 0 var(--space-2) 0;
+}
+
+h2, .h2 {
+  font-family: var(--font-serif);
+  font-size: var(--text-size-h2);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  margin: 0 0 var(--space-2) 0;
+}
+
+h3, .h3 {
+  font-family: var(--font-serif);
+  font-size: var(--text-size-h3);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  margin: 0 0 var(--space-2) 0;
+}
+
+/* Body — clean sans, 16–18px */
+p {
+  margin: 0 0 var(--space-2) 0;
+  font-size: var(--text-size-body);
+  line-height: var(--line-height-body);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.lead {
+  font-size: var(--text-size-body-large);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-muted);
+}
+
+/* Transitions — 150–200ms, ease-in-out, no bounce */
+.Transition {
+  transition-duration: var(--transition-duration);
+  transition-timing-function: var(--transition-ease);
+}
+
+/* Focus — clear, accessible */
+:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+button:focus:not(:focus-visible),
+a:focus:not(:focus-visible) {
+  outline: none;
+}
